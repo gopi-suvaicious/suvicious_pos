@@ -34,7 +34,7 @@ import {
 } from '../utils/format';
 import { ToastContainer, ToastItem } from '../components/ui';
 
-const STORAGE_KEY = 'savora_pos_state_v1';
+const STORAGE_KEY = 'suvaicious_pos_state_v1';
 
 export interface PosDraftCart {
   editingOrderId?: string;
@@ -162,7 +162,7 @@ export const PosProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   }, []);
 
   const currentActorName =
-    state.staff.find((s) => s.id === state.activeUserId)?.name || 'Vikramaditya Rao';
+    state.staff.find((s) => s.id === state.activeUserId)?.name || 'Gopinath';
 
   const appendActivity = (
     prev: PosAppState,

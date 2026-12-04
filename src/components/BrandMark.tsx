@@ -37,7 +37,7 @@ export const BrandMark: React.FC<BrandMarkProps> = ({
       {showText && (
         <div className="min-w-0">
           <div className={`font-semibold tracking-tight leading-tight text-base ${titleColor}`}>
-            Savora <span className="font-normal opacity-80">POS</span>
+            Suvaicious <span className="font-normal opacity-80">POS</span>
           </div>
           {subtitle && (
             <div className={`text-[11px] font-medium tracking-wide uppercase ${subColor}`}>

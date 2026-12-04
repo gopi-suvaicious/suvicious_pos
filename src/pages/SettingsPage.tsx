@@ -153,7 +153,7 @@ export const SettingsPage: React.FC = () => {
                     type="text"
                     value={newOutletName}
                     onChange={(e) => setNewOutletName(e.target.value)}
-                    placeholder="Savora Bistro — Whitefield"
+                    placeholder="Suvaicious Bistro — Whitefield"
                     className="w-full px-3 py-2 rounded-xl border border-slate-200"
                   />
                 </div>
@@ -461,7 +461,7 @@ export const SettingsPage: React.FC = () => {
         onClose={() => setResetConfirmOpen(false)}
         onConfirm={resetDemoData}
         title="Reset Prototype Data?"
-        message="This will clear all localStorage changes and restore the default Savora POS demo dataset."
+        message="This will clear all localStorage changes and restore the default Suvaicious POS demo dataset."
         confirmLabel="Reset Data"
       />
     </div>

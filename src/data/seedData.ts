@@ -131,7 +131,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
   outlets: [
     {
       id: 'out-1',
-      name: 'Savora Bistro — Indiranagar',
+      name: 'Suvaicious Bistro — Indiranagar',
       city: 'Bengaluru',
       address: '100 Feet Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038',
       phone: '+91 80 4123 8890',
@@ -139,7 +139,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
     },
     {
       id: 'out-2',
-      name: 'Savora Bistro — Koramangala',
+      name: 'Suvaicious Bistro — Koramangala',
       city: 'Bengaluru',
       address: '80 Feet Road, 4th Block, Koramangala, Bengaluru 560034',
       phone: '+91 80 4123 9921',
@@ -304,7 +304,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
       date: daysAgo(1),
       reason: 'PO-2026-081 Goods Received',
       referenceId: 'PO-2026-081',
-      performedBy: 'Arjun Nair',
+      performedBy: 'Dinesh Kumar',
     },
     {
       id: 'mov-2',
@@ -315,7 +315,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
       unit: 'kg',
       date: hoursAgo(6),
       reason: 'Over-ripe batch discarded during prep',
-      performedBy: 'Chef Kabir',
+      performedBy: 'Chef Chiththuraj',
     },
     {
       id: 'mov-3',
@@ -682,7 +682,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
       zone: 'Main Dining',
       capacity: 4,
       status: 'reserved',
-      reservedFor: 'Mr. Vikram Mehta (1:30 PM)',
+      reservedFor: 'Gopinath (1:30 PM)',
     },
     {
       id: 'tbl-6',
@@ -726,9 +726,9 @@ export const INITIAL_SEED_STATE: PosAppState = {
   customers: [
     {
       id: 'cust-1',
-      name: 'Rohan Sharma',
+      name: 'Rishi',
       phone: '+91 98450 11223',
-      email: 'rohan.sharma@gmail.com',
+      email: 'rishi.k@gmail.com',
       address: '12th Main, Indiranagar, Bengaluru',
       totalOrders: 14,
       totalSpent: 16480,
@@ -737,9 +737,9 @@ export const INITIAL_SEED_STATE: PosAppState = {
     },
     {
       id: 'cust-2',
-      name: 'Ananya Iyer',
+      name: 'Hasan',
       phone: '+91 99001 44556',
-      email: 'ananya.iyer@outlook.com',
+      email: 'hasan.m@outlook.com',
       address: 'Domlur Layout, Bengaluru',
       totalOrders: 9,
       totalSpent: 11240,
@@ -748,9 +748,9 @@ export const INITIAL_SEED_STATE: PosAppState = {
     },
     {
       id: 'cust-3',
-      name: 'Kabir Malhotra',
+      name: 'Chiththuraj',
       phone: '+91 98862 77889',
-      email: 'kabir.m@techcorp.in',
+      email: 'chiththuraj@techcorp.in',
       address: 'Koramangala 4th Block, Bengaluru',
       totalOrders: 21,
       totalSpent: 28950,
@@ -759,9 +759,9 @@ export const INITIAL_SEED_STATE: PosAppState = {
     },
     {
       id: 'cust-4',
-      name: 'Meera Krishnan',
+      name: 'Gopinath',
       phone: '+91 97410 33221',
-      email: 'meera.k@designstudio.co',
+      email: 'gopinath.s@designstudio.co',
       address: 'Ulsoor Lake Road, Bengaluru',
       totalOrders: 6,
       totalSpent: 6420,
@@ -779,7 +779,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
       tableId: 'tbl-1',
       tableNumber: 'T-01',
       customerId: 'cust-2',
-      customerName: 'Ananya Iyer',
+      customerName: 'Hasan',
       items: [
         {
           cartItemId: 'ci-1',
@@ -834,7 +834,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
       outletId: 'out-1',
       orderType: 'Delivery',
       customerId: 'cust-1',
-      customerName: 'Rohan Sharma',
+      customerName: 'Rishi',
       items: [
         {
           cartItemId: 'ci-4',
@@ -880,7 +880,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
       tableId: 'tbl-2',
       tableNumber: 'T-02',
       customerId: 'cust-3',
-      customerName: 'Kabir Malhotra',
+      customerName: 'Chiththuraj',
       items: [
         {
           cartItemId: 'ci-6',
@@ -972,7 +972,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
       tableId: 'tbl-6',
       tableNumber: 'P-01',
       customerId: 'cust-4',
-      customerName: 'Meera Krishnan',
+      customerName: 'Gopinath',
       items: [
         {
           cartItemId: 'ci-10',
@@ -1014,7 +1014,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
       createdAt: daysAgo(1),
       outletId: 'out-1',
       orderType: 'Takeaway',
-      customerName: 'Deepak Verma',
+      customerName: 'Sathish',
       items: [
         {
           cartItemId: 'ci-12',
@@ -1047,7 +1047,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
       outletId: 'out-1',
       orderType: 'Dine-In',
       tableNumber: 'T-04',
-      customerName: 'Siddharth Rao',
+      customerName: 'Harish',
       items: [
         {
           cartItemId: 'ci-13',
@@ -1077,7 +1077,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
   holdOrders: [
     {
       id: 'hold-1',
-      label: 'Takeaway — Priya (Phone Order)',
+      label: 'Takeaway — Naveen (Phone Order)',
       savedAt: minsAgo(35),
       orderType: 'Takeaway',
       items: [
@@ -1183,7 +1183,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
     {
       id: 'sup-1',
       name: 'Nandini Dairy & Fresh Foods',
-      contactPerson: 'Suresh Gowda',
+      contactPerson: 'Muthu Kumar',
       phone: '+91 98451 66700',
       email: 'orders@nandinifresh.in',
       gstin: '29AAACN1234F1Z2',
@@ -1193,7 +1193,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
     {
       id: 'sup-2',
       name: 'Deccan Poultry & Meat Co.',
-      contactPerson: 'Imran Qureshi',
+      contactPerson: 'Hasan Ali',
       phone: '+91 99800 55412',
       email: 'supply@deccanmeats.com',
       gstin: '29AABCD7890K1Z8',
@@ -1203,7 +1203,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
     {
       id: 'sup-3',
       name: 'Kaveri Wholesale Staples & Spices',
-      contactPerson: 'Lakshmi Narayanan',
+      contactPerson: 'Selvam',
       phone: '+91 94480 22334',
       email: 'billing@kaveristaples.in',
       gstin: '29AAACK5521M1Z9',
@@ -1318,7 +1318,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
       amount: 4800,
       date: daysAgo(1).split('T')[0],
       paymentMethod: 'UPI',
-      notes: 'Printed Savora logo sleeves',
+      notes: 'Printed Suvaicious logo sleeves',
     },
     {
       id: 'exp-3',
@@ -1341,70 +1341,70 @@ export const INITIAL_SEED_STATE: PosAppState = {
   staff: [
     {
       id: 'stf-1',
-      name: 'Vikramaditya Rao',
+      name: 'Gopinath',
       role: 'Owner',
       phone: '+91 98450 90001',
-      email: 'vikram@savorabistro.in',
+      email: 'gopinath@suvaicious.in',
       pin: '1001',
       status: 'Active',
       joinedAt: '2024-01-15',
     },
     {
       id: 'stf-2',
-      name: 'Priya Menon',
+      name: 'Rishi',
       role: 'Manager',
       phone: '+91 98450 90002',
-      email: 'priya.m@savorabistro.in',
+      email: 'rishi@suvaicious.in',
       pin: '2044',
       status: 'Active',
       joinedAt: '2024-03-10',
     },
     {
       id: 'stf-3',
-      name: 'Karthik Hegde',
+      name: 'Hasan',
       role: 'Cashier',
       phone: '+91 98450 90003',
-      email: 'karthik@savorabistro.in',
+      email: 'hasan@suvaicious.in',
       pin: '3312',
       status: 'Active',
       joinedAt: '2024-06-01',
     },
     {
       id: 'stf-4',
-      name: 'Chef Kabir Sen',
+      name: 'Chiththuraj',
       role: 'Kitchen Staff',
       phone: '+91 98450 90004',
-      email: 'kabir.chef@savorabistro.in',
+      email: 'chiththuraj@suvaicious.in',
       pin: '4450',
       status: 'Active',
       joinedAt: '2024-02-20',
     },
     {
       id: 'stf-5',
-      name: 'Arjun Nair',
+      name: 'Dinesh Kumar',
       role: 'Inventory Manager',
       phone: '+91 98450 90005',
-      email: 'arjun.n@savorabistro.in',
+      email: 'dinesh@suvaicious.in',
       pin: '5510',
       status: 'Active',
       joinedAt: '2024-08-12',
     },
     {
       id: 'stf-6',
-      name: 'Sneha Kulkarni',
+      name: 'Praveen Raj',
       role: 'Accountant',
       phone: '+91 98450 90006',
-      email: 'sneha.acc@savorabistro.in',
+      email: 'praveen@suvaicious.in',
       pin: '6621',
       status: 'Active',
       joinedAt: '2024-04-05',
     },
     {
       id: 'stf-7',
-      name: 'Rahul Das',
+      name: 'Vignesh',
       role: 'Waiter',
       phone: '+91 98450 90007',
-      email: 'rahul.d@savorabistro.in',
+      email: 'vignesh@suvaicious.in',
       pin: '7718',
       status: 'Active',
       joinedAt: '2025-01-10',
@@ -1413,7 +1413,7 @@ export const INITIAL_SEED_STATE: PosAppState = {
   rolePermissions: DEFAULT_ROLE_PERMISSIONS,
   activeUserId: 'stf-1',
   settings: {
-    restaurantName: 'Savora Bistro & Kitchen',
+    restaurantName: 'Suvaicious Bistro & Kitchen',
     tagline: 'Modern Indian & Artisanal Wood-Fired Dining',
     currencySymbol: '₹',
     fssaiLicense: '11224331000894',
@@ -1421,14 +1421,14 @@ export const INITIAL_SEED_STATE: PosAppState = {
     defaultGstRate: 5,
     gstInclusive: false,
     serviceChargePercent: 0,
-    invoicePrefix: 'INV-SAV',
-    invoiceFooter: 'Thank you for dining with Savora! Visit us again soon.',
+    invoicePrefix: 'INV-SUV',
+    invoiceFooter: 'Thank you for dining with Suvaicious! Visit us again soon.',
     showQrOnInvoice: true,
     acceptCash: true,
     acceptUpi: true,
     acceptCard: true,
     acceptSplit: true,
-    upiId: 'savorabistro@icici',
+    upiId: 'suvaiciousbistro@icici',
     thermalPrinterWidth: '80mm',
     autoPrintKot: true,
     autoPrintBill: false,
@@ -1445,28 +1445,28 @@ export const INITIAL_SEED_STATE: PosAppState = {
       timestamp: minsAgo(11),
       message: 'KOT-401 sent to kitchen for Table P-01 (ORD-1045)',
       module: 'POS / KDS',
-      actor: 'Karthik Hegde',
+      actor: 'Hasan',
     },
     {
       id: 'act-2',
       timestamp: minsAgo(24),
       message: 'Order ORD-1043 opened on Table T-02 (₹1,002.75)',
       module: 'POS / Billing',
-      actor: 'Rahul Das',
+      actor: 'Vignesh',
     },
     {
       id: 'act-3',
       timestamp: hoursAgo(2),
       message: 'Payment settled via Card for ORD-1042 (₹1,254.75) & stock deducted',
       module: 'Billing & Inventory',
-      actor: 'Karthik Hegde',
+      actor: 'Hasan',
     },
     {
       id: 'act-4',
       timestamp: hoursAgo(5),
       message: 'PO-2026-082 approved for Nandini Dairy & Fresh Foods',
       module: 'Purchasing',
-      actor: 'Priya Menon',
+      actor: 'Rishi',
     },
   ],
 };

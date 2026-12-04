@@ -1,4 +1,4 @@
-name: Deploy Savora POS to GitHub Pages
+name: Deploy Suvaicious POS to GitHub Pages
 
 on:
   push:
